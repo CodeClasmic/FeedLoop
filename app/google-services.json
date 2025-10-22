@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "337243821961",
+    "project_id": "feedloop-f5658",
+    "storage_bucket": "feedloop-f5658.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:337243821961:android:903715b82122f28106f358",
+        "android_client_info": {
+          "package_name": "com.andml.feedloop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUSfdltzNdNi769SLbUyyGqzY-7BJ2c2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
